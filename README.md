@@ -52,10 +52,10 @@ Nova-Virtual-Assistant/
 
 Voice recognition works best in supported browsers such as Google Chrome. Microphone permission is required.
 
+
 ## 👩‍💻 Author
 
-Created as a learning project using HTML, CSS, and JavaScript.
+**Annu Yadav**
 
----
-
-**NOVA – Your Personal Virtual Assistant**
+- GitHub: [Annu29-ui](https://github.com/Annu29-ui)
+- Project: Nova – Virtual Assistant
